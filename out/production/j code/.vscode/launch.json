@@ -1,0 +1,196 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "patter",
+            "request": "launch",
+            "mainClass": "webkul.patter",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_1",
+            "request": "launch",
+            "mainClass": "Question_1",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_1",
+            "request": "launch",
+            "mainClass": "src.opps.Question_1",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "custam_class",
+            "request": "launch",
+            "mainClass": "src.opps.custam_class",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Ch_1",
+            "request": "launch",
+            "mainClass": "method.Ch_1",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Questin_5",
+            "request": "launch",
+            "mainClass": "Arrays.Questin_5",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_4",
+            "request": "launch",
+            "mainClass": "Arrays.Question_4",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_3",
+            "request": "launch",
+            "mainClass": "Arrays.Question_3",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_2",
+            "request": "launch",
+            "mainClass": "Arrays.Question_2",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question_1",
+            "request": "launch",
+            "mainClass": "Arrays.Question_1",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question",
+            "request": "launch",
+            "mainClass": "Arrays.Question",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Chapter_1",
+            "request": "launch",
+            "mainClass": "Arrays.Chapter_1",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "call_by_value",
+            "request": "launch",
+            "mainClass": "call_by_value",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "javaWithPerimeter",
+            "request": "launch",
+            "mainClass": "javaWithPerimeter",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "function",
+            "request": "launch",
+            "mainClass": "function",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "patter",
+            "request": "launch",
+            "mainClass": "patter",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Questin_loops",
+            "request": "launch",
+            "mainClass": "Questin_loops",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Chapter2",
+            "request": "launch",
+            "mainClass": "Chapter2",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Chapter_4",
+            "request": "launch",
+            "mainClass": "Chapter_4",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question",
+            "request": "launch",
+            "mainClass": "Question",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question2",
+            "request": "launch",
+            "mainClass": "Question2",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question3",
+            "request": "launch",
+            "mainClass": "Question3",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question4",
+            "request": "launch",
+            "mainClass": "Question4",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "Question5",
+            "request": "launch",
+            "mainClass": "Question5",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "hello",
+            "request": "launch",
+            "mainClass": "hello",
+            "projectName": "j code_692357bc"
+        },
+        {
+            "type": "java",
+            "name": "input",
+            "request": "launch",
+            "mainClass": "input",
+            "projectName": "j code_692357bc"
+        }
+    ]
+}
